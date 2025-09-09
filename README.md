@@ -1,16 +1,14 @@
 # sm_tech
-
 A new Flutter project.
-
 ## Getting Started
-
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+Recorded Video drive link
+https://drive.google.com/file/d/1K43c6N9I2ZWUUX7CoyVi0wZ-OQUelH0E/view?usp=drivesdk
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+#Splash screen useing 3s extra delay
+#Useing getx page route
+#From validation included
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Thank you for reading.
+
